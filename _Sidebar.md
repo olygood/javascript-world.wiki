@@ -1,5 +1,5 @@
 * [codecademy](https://www.codecademy.com/fr)
 * [codepen](https://codepen.io/)
-* [w3schools](https://www.w3schools.com/)
+* [w3schools](https://www.w3schools.com/jsref/default.asp)
 * [developer/mozilla](https://developer.mozilla.org/fr/docs/Web/JavaScript)
 * [freecodecamp](https://www.freecodecamp.org/)
