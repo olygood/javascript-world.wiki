@@ -1,4 +1,4 @@
-* [codecademy](https://www.codecademy.com/catalog/subject/all)
+* [codecademy](https://www.codecademy.com/fr)
 * [codepen](https://codepen.io/)
 * [w3schools](https://www.w3schools.com/)
 * [developer/mozilla](https://developer.mozilla.org/fr/docs/Web/JavaScript)
